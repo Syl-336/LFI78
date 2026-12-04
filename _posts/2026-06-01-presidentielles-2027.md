@@ -24,6 +24,7 @@ excerpt: Votez Mélenchon !
 - [Arguments pour faire voter LFI.](https://fairevoterlfi.fr/)
 - [LFI: désintox.](https://desintox.lafranceinsoumise.fr/)
 - [BonPote: Comment les groupes politiques votent-ils à l'Assemblée ? ](https://www.leurs-votes.fr/)
+- [Pollbuster : décrypter les sondages présidentiels 2027.](https://pollbuster.fr)
 - [#IgnoreLExtremeDroite]({{ site.baseurl }}{% link _posts/2026-10-26-iled.md %})
 
 ## Propagande anti-Mélenchon
