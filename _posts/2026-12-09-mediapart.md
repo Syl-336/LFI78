@@ -20,7 +20,7 @@ excerpt: Un peu de contexte...
 - [Danièle Obono indique que Mediapart n'a jamais informé sur son travail sur la lutte contre l'antisémitisme, alors qu'ils avaient l'info.](https://www.instagram.com/p/DgxAsw-iGOA/?img_index=1)
 - [Histoires Crépues: Mélenchon antisémite ? (40min)](https://www.youtube.com/watch?v=N7-RLuZvAUc&t=4380s)
 
-##  Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
+### Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
 
 - [L'ATLANTISME - Marlène Rosato, Saïd Bouamama, Yazid Arifi (1h24)](https://www.youtube.com/watch?v=lm78DlTf29w)
 - [LE SIONISME DE GAUCHE - SIMON ASSOUN, THIERRY LABICA... (1h46)](https://www.youtube.com/watch?v=DGaG0f5qYw0)
