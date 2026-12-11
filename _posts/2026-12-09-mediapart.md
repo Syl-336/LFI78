@@ -1,0 +1,29 @@
+---
+layout: post
+title: Mediapart reproche à Mélenchon des posts antisémites
+categories: [politique]
+excerpt: Un peu de contexte...
+---
+
+## L'article
+
+[Mediapart: Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes.](https://www.mediapart.fr/journal/politique/091226/les-comptes-facebook-de-jean-luc-melenchon-ont-partage-des-posts-antisemites-et-complotistes)
+
+## Réactions
+
+- [Mélenchon: Les réponses complètes à Mediapart.](https://melenchon.fr/2026/12/09/les-reponses-completes-a-mediapart/)
+- [Réponse de Mélenchon lors du moment politique.](https://www.youtube.com/watch?v=kcDe-swhYmk)
+- [« Les juifs sont embrigadés dans la lutte contre LFI » Michèle Sibony](https://piaille.fr/@kodr/117761102416415490)
+- [Charlotte Ensaigne répond a Mediapart et son enquête contre Mélenchon.](https://www.youtube.com/watch?v=4dywG6QRqho)
+- [Arrêt sur Images: contre Mélenchon, opération "misclic"](https://www.arretsurimages.net/chroniques/obsessions/mediapart-contre-melenchon-operation-misclic)
+- [Frustration Magazine: Médiapart et les posts Facebook de Mélenchon : une approche biaisée.](https://frustrationmagazine.fr/mediapart-et-les-posts-facebook-de-melenchon-une-approche-biaisee)
+- [Danièle Obono indique que Mediapart n'a jamais informé sur son travail sur la lutte contre l'antisémitisme, alors qu'ils avaient l'info.](https://www.instagram.com/p/DgxAsw-iGOA/?img_index=1)
+- [Histoires Crépues: Mélenchon antisémite ? (40min)](https://www.youtube.com/watch?v=N7-RLuZvAUc&t=4380s)
+
+##  Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
+
+- [L'ATLANTISME - Marlène Rosato, Saïd Bouamama, Yazid Arifi (1h24)](https://www.youtube.com/watch?v=lm78DlTf29w)
+- [LE SIONISME DE GAUCHE - SIMON ASSOUN, THIERRY LABICA... (1h46)](https://www.youtube.com/watch?v=DGaG0f5qYw0)
+- [LE PROGRESSISME LIBÉRAL -@wissamxelka MORGANE MERTEUIL (1h44)](https://www.youtube.com/watch?v=MVXYDXStH_c)
+- [L'ANTI-FRANCE INSOUMISE - THERY, KOUVELAKIS, SCHIAPPA (1h39)](https://www.youtube.com/watch?v=DjM-va3SI5s)
+- [LE PLÉNELISME - KOUVELAKIS, VIEILLESCAZES, BOUAMAMA (2h02)](https://www.youtube.com/watch?v=T7ty_LM4aAU)
