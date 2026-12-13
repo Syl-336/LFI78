@@ -14,11 +14,13 @@ excerpt: Un peu de contexte...
 - [Mélenchon: Les réponses complètes à Mediapart.](https://melenchon.fr/2026/12/09/les-reponses-completes-a-mediapart/)
 - [Réponse de Mélenchon lors du moment politique.](https://www.youtube.com/watch?v=kcDe-swhYmk)
 - [« Les juifs sont embrigadés dans la lutte contre LFI » Michèle Sibony](https://piaille.fr/@kodr/117761102416415490)
+- [Elie DUPREY de Tsedek: Une tempête dans un verre d’eau.](https://piaille.fr/@tsedek/117769323758380197)
 - [Charlotte Ensaigne répond a Mediapart et son enquête contre Mélenchon.](https://www.youtube.com/watch?v=4dywG6QRqho)
 - [Arrêt sur Images: contre Mélenchon, opération "misclic"](https://www.arretsurimages.net/chroniques/obsessions/mediapart-contre-melenchon-operation-misclic)
 - [Frustration Magazine: Médiapart et les posts Facebook de Mélenchon : une approche biaisée.](https://frustrationmagazine.fr/mediapart-et-les-posts-facebook-de-melenchon-une-approche-biaisee)
 - [Danièle Obono indique que Mediapart n'a jamais informé sur son travail sur la lutte contre l'antisémitisme, alors qu'ils avaient l'info.](https://www.instagram.com/p/DgxAsw-iGOA/?img_index=1)
 - [Histoires Crépues: Mélenchon antisémite ? (40min)](https://www.youtube.com/watch?v=N7-RLuZvAUc&t=4380s)
+- [Mathieu Burgalassi: Mélenchon antisémite ? Comment analyser les accusations de Mediapart ? (39min)](https://www.youtube.com/watch?v=chCoX51yBMw)
 
 ### Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
 
