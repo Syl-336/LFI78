@@ -2,7 +2,7 @@
 layout: post
 title: La bourgeoisie
 categories: [politique]
-excerpt: "Il y a une lutte des classes, évidemment, mais c'est ma classe, la classe des riches qui mène la lutte. Et nous sommes en train de gagner." *~Warren Buffett*
+excerpt: "Il y a une lutte des classes, évidemment, mais c'est ma classe, la classe des riches qui mène la lutte. Et nous sommes en train de gagner." ~Warren Buffett
 ---
 
 # Entretiens
