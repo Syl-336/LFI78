@@ -14,6 +14,7 @@ excerpt: "Il y a une lutte des classes, évidemment, mais c'est ma classe, la cl
 - [Marc Endeweld:](https://marcendeweld.substack.com/)
   - [ELUCID: L'ÉTAT a engraissé des MILLIARDAIRES qui veulent dominer la FRANCE (1h36)](https://www.youtube.com/watch?v=LzYO0XlHWG8)
   - [Vivre Moins Con: Voilà comment "l'argent magique" est accaparé (1h41)](https://www.youtube.com/watch?v=AlgLcD91s1M)
+  - [ThinkerView: L'argent magique pour eux, les dettes pour nous ? (3h)](https://www.youtube.com/watch?v=LCI7oXC8HRM)
 - [Nicolas Framont:](https://frustrationmagazine.fr/)
   - [ELUCID: De Macron au RN, les PARASITES sont prêts à TOUT pour maintenir leurs INTÉRÊTS (1h30)](https://indymotion.fr/w/rS1YnYQ4ZYRhUS4jbuCqnk)
 - [Blast: FAUT-IL MANGER LES RICHES POUR SAUVER LA FRANCE ?](https://www.youtube.com/watch?v=kCYpyGZcEeo)

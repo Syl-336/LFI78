@@ -13,7 +13,8 @@ excerpt: Un peu de contexte...
 
 - [Mélenchon: Les réponses complètes à Mediapart.](https://melenchon.fr/2026/12/09/les-reponses-completes-a-mediapart/)
 - [Réponse de Mélenchon lors du moment politique.](https://www.youtube.com/watch?v=kcDe-swhYmk)
-- [« Les juifs sont embrigadés dans la lutte contre LFI » Michèle Sibony](https://piaille.fr/@kodr/117761102416415490)
+- [Michèle Sibony: « Les juifs sont embrigadés dans la lutte contre LFI »](https://piaille.fr/@kodr/117761102416415490)
+- [Michèle Sibony: Encore nous !](https://pjdf.fr/contributions/encore-nous)
 - [Elie DUPREY de Tsedek: Une tempête dans un verre d’eau.](https://piaille.fr/@tsedek/117769323758380197)
 - [Charlotte Ensaigne répond a Mediapart et son enquête contre Mélenchon.](https://www.youtube.com/watch?v=4dywG6QRqho)
 - [Arrêt sur Images: contre Mélenchon, opération "misclic"](https://www.arretsurimages.net/chroniques/obsessions/mediapart-contre-melenchon-operation-misclic)
