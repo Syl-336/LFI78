@@ -22,6 +22,8 @@ excerpt: Un peu de contexte...
 - [Danièle Obono indique que Mediapart n'a jamais informé sur son travail sur la lutte contre l'antisémitisme, alors qu'ils avaient l'info.](https://www.instagram.com/p/DgxAsw-iGOA/?img_index=1)
 - [Histoires Crépues: Mélenchon antisémite ? (40min)](https://www.youtube.com/watch?v=N7-RLuZvAUc&t=4380s)
 - [Mathieu Burgalassi: Mélenchon antisémite ? Comment analyser les accusations de Mediapart ? (39min)](https://www.youtube.com/watch?v=chCoX51yBMw)
+- [BadMulch: "Pourquoi on a publié ça" Médiapart se défend des nombreuses critiques sur l'article JLM (23min)](https://www.youtube.com/watch?v=jCDZpkZI1Vg)
+- [A Gauche: Passe d’armes entre Nicolas Framont Edwy Plenel - Article de Mediapart Mélenchon (17min)](https://www.youtube.com/watch?v=tzSrgWxxvyo)
 
 ### Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
 
