@@ -22,6 +22,7 @@ excerpt: "L'ignorance, c'est la force"
   - [Rhinocéros](https://www.youtube.com/watch?v=-EKqiH9ceoc&list=PLv1KZC6gJTFkFmZmlejLN6qyV7gvcmXwd)
   - [4ème pouvoir avec ACRIMED](https://www.youtube.com/playlist?list=PLv1KZC6gJTFk2ITJmLvLnyL6d8XIcj1NO)
   - [Le ZAP](https://www.youtube.com/playlist?list=PLv1KZC6gJTFnckgNteHy8GuYo8UezBJpW)
+  - [ARCOM : L'ÉTAT DÉCLARE LA GUERRE AUX MÉDIAS INDÉS ET AUX RÉSEAUX SOCIAUX (1h42)](https://www.youtube.com/watch?v=hl26Q9cZeLo)
 - [ELUCID](https://elucid.media/) [![youtube]({{ site.baseurl }}/images/icon-youtube.png)](https://www.youtube.com/@ElucidMedia) [![peertube]({{ site.baseurl }}/images/icon-peertube.png)](https://indymotion.fr/c/elucid_media/videos) [![mastodon]({{ site.baseurl }}/images/icon-mastodon.png)](https://indymotion.fr/@elucid):
   - [REVUE DE PRESSE - Syndrome de la page 27](https://www.youtube.com/playlist?list=PLP7NM2PkDfTgbN9SXugiA22Zw8W_n9Ojy)
   - [CHRONIQUES DUO](https://www.youtube.com/playlist?list=PLP7NM2PkDfTj2UbmFWdcAmaiKTFnPar-a)

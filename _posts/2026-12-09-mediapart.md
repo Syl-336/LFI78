@@ -31,7 +31,7 @@ excerpt: Un peu de contexte...
 - [Laurent Binet: 8%](https://blogs.mediapart.fr/laurent-binet/blog/131226/8)
 - [Arrêt sur Images: Accusations d'antisémitisme contre Mélenchon : "une abjection morale et intellectuelle".](https://www.youtube.com/watch?v=iM0kQ4mTQos)
 
-### Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
+### [Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?](https://www.youtube.com/playlist?list=PLM9lPq_5WiHw)
 
 - [L'ATLANTISME - Marlène Rosato, Saïd Bouamama, Yazid Arifi (1h24)](https://www.youtube.com/watch?v=lm78DlTf29w)
 - [LE SIONISME DE GAUCHE - SIMON ASSOUN, THIERRY LABICA... (1h46)](https://www.youtube.com/watch?v=DGaG0f5qYw0)
