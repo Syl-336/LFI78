@@ -24,6 +24,7 @@ excerpt: Un peu de contexte...
 - [Mathieu Burgalassi: Mélenchon antisémite ? Comment analyser les accusations de Mediapart ? (39min)](https://www.youtube.com/watch?v=chCoX51yBMw)
 - [BadMulch: "Pourquoi on a publié ça" Médiapart se défend des nombreuses critiques sur l'article JLM (23min)](https://www.youtube.com/watch?v=jCDZpkZI1Vg)
 - [A Gauche: Passe d’armes entre Nicolas Framont Edwy Plenel - Article de Mediapart Mélenchon (17min)](https://www.youtube.com/watch?v=tzSrgWxxvyo)
+- [PDH: L'INGÉRENCE DE MEDIAPART ENTRE EELV et LFI pour MENACER L'ACCORD (42min)](https://www.youtube.com/watch?v=V0cW08BDIy8)
 
 ### Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
 
