@@ -26,6 +26,9 @@ excerpt: Un peu de contexte...
 - [A Gauche: Passe d’armes entre Nicolas Framont Edwy Plenel - Article de Mediapart Mélenchon (17min)](https://www.youtube.com/watch?v=tzSrgWxxvyo)
 - [PDH: L'INGÉRENCE DE MEDIAPART ENTRE EELV et LFI pour MENACER L'ACCORD (42min)](https://www.youtube.com/watch?v=V0cW08BDIy8)
 - [Canard Réfractaire: POURQUOI MÉDIAPART FAIT CA ? 😭 (Médiapart = C.I.A ?) (11min)](https://www.youtube.com/watch?v=ZrQQu26cT_M)
+- [Dans sa croisade pour détruire LFI par des accusations d'antisémitisme infondées, Médiapart a accidentellement... repris un cliché antisémite.](https://www.reddit.com/r/FranceDigeste/comments/1yn31dp/dans_sa_croisade_pour_d%C3%A9truire_lfi_par_des/)
+- [Laurent Binet: 8%](https://blogs.mediapart.fr/laurent-binet/blog/131226/8)
+- [Arrêt sur Images: Accusations d'antisémitisme contre Mélenchon : "une abjection morale et intellectuelle".](https://www.youtube.com/watch?v=iM0kQ4mTQos)
 
 ### Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?
 
