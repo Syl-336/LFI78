@@ -25,3 +25,9 @@ excerpt: "Mettre fin au capitalisme ? Faudra m'expliquer ce qu'on met à la plac
 
 - [La Tribune Dimanche: Yannick Jadot, sénateur Les Écologistes de Paris : « Jean-Luc Mélenchon doit faire les clarifications nécessaires pour rester dans l’arc républicain »](https://www.latribune.fr/article/la-tribune-dimanche/politique/1836232818177814/yannick-jadot-senateur-les-ecologistes-de-paris-jean-luc-melenchon-doit-faire-les-clarifications-necessaires-pour-rester-dans-l-arc-republicain)
 - [Tondelier sur la Jeune Garde et Raphaël Arnault.](https://www.instagram.com/reels/DU6g2gmjJy5/)
+
+## Accord avec LFI
+
+- [QG Décolonial: LFI – Les Écologistes : un accord et quelques conséquences.](https://qgdecolonial.fr/lfi-les-ecologistes-un-accord-et-quelques-consequences/)
+- [PDH: LES SECRETS DE L'ACCORD entre EELV et LFI ! STATHIS NOUS DÉVOILE TOUT ! (1h17)](https://www.youtube.com/watch?v=Y4T0xWlvTxw)
+- [PaduTeam: TONDELIER REJOINT MÉLENCHON : C’EST UNE CATASTROPHE (comme prévu) (50min)](https://www.youtube.com/watch?v=MyOyIfYDFqA)
