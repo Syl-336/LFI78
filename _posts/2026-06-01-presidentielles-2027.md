@@ -30,9 +30,12 @@ excerpt: Votez Mélenchon !
 
 ## Propagande anti-Mélenchon
 - [Blast/Acrimed: LES MÉDIAS CONTRE MÉLENCHON : 15 ANS À DIABOLISER LA GAUCHE (1h56)](https://www.youtube.com/watch?v=NrWl84bQRPY)
-- [Acrimed: Les Unes de la presse écrite contre Mélenchon et LFI.](https://www.acrimed.org/Les-Unes-de-la-presse-ecrite-contre-Melenchon-et)
+- ACRIMED:
+  - [Les Unes de la presse écrite contre Mélenchon et LFI.](https://www.acrimed.org/Les-Unes-de-la-presse-ecrite-contre-Melenchon-et)
+  - [« Voter Mélenchon, c’est élire Le Pen » : les médias en campagne contre LFI/](https://www.acrimed.org/Voter-Melenchon-c-est-elire-Le-Pen-les-medias-en)
 
 ## Les extrêmes
+- [David Lisnard.]({{ site.baseurl }}{% link _posts/2026-12-21-lisnard.md %})  
 - [Les macronistes.]({{ site.baseurl }}{% link _posts/2025-01-01-macron.md %})  
 - [Le Rassemblement National.]({{ site.baseurl }}{% link _posts/2025-01-01-rn.md %})
 

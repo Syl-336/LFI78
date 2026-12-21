@@ -30,6 +30,7 @@ excerpt: Un peu de contexte...
 - [Laurent Binet sur C ce soir: Edwy Plenel utilise malencontreusement un trope antisémite dans son article qui dénonce l'antisémitisme de Mélenchon.](https://youtu.be/A6m6jpn0RZ0?t=1359)
 - [Laurent Binet: 8%](https://blogs.mediapart.fr/laurent-binet/blog/131226/8)
 - [Arrêt sur Images: Accusations d'antisémitisme contre Mélenchon : "une abjection morale et intellectuelle".](https://www.youtube.com/watch?v=iM0kQ4mTQos)
+- [PaduTeam: BACKSEAT DÉNONCE LE HARCÈLEMENT DE MEDIAPART PAR LES INSOUMIS !! (49min)](https://www.youtube.com/watch?v=u7SiP6MILVw)
 
 ### [Paroles d'Honneur: DE QUOI MEDIAPART EST-IL LE NOM ?](https://www.youtube.com/playlist?list=PLM9lPq_5WiHw)
 
