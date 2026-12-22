@@ -39,3 +39,4 @@ excerpt: Un peu de contexte...
 - [LE PROGRESSISME LIBÉRAL -@wissamxelka MORGANE MERTEUIL (1h44)](https://www.youtube.com/watch?v=MVXYDXStH_c)
 - [L'ANTI-FRANCE INSOUMISE - THERY, KOUVELAKIS, SCHIAPPA (1h39)](https://www.youtube.com/watch?v=DjM-va3SI5s)
 - [LE PLÉNELISME - KOUVELAKIS, VIEILLESCAZES, BOUAMAMA (2h02)](https://www.youtube.com/watch?v=T7ty_LM4aAU)
+- [MEDIAPART, LA FAUTE DE TROP ? Yazid Arifi, Stathis Kouvelakis, Elie Duprey et Nicolas Vieillescazes (2h07)](https://www.youtube.com/watch?v=BruGI0FivFU)
